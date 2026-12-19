@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SmartSetu India transparent government services prototype">
+  <title>SmartSetu India | Citizen services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-mark">S</span><span>SmartSetu <em>India</em></span></div>
+      <div class="profile-mini"><div class="avatar">RK</div><div><strong>Riya Kapoor</strong><small>Citizen account</small></div><span class="online"></span></div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <p class="nav-label">Workspace</p>
+        <button class="nav-item active" data-view="overview"><span class="nav-icon">⌂</span> Overview</button>
+        <button class="nav-item" data-view="services"><span class="nav-icon">▦</span> Find a service <b class="nav-count">12</b></button>
+        <button class="nav-item" data-view="applications"><span class="nav-icon">◫</span> My applications</button>
+        <button class="nav-item" data-view="grievances"><span class="nav-icon">◌</span> Grievances</button>
+        <p class="nav-label second">Account</p>
+        <button class="nav-item" data-view="notifications"><span class="nav-icon">◔</span> Notifications <b class="nav-count alert">3</b></button>
+        <button class="nav-item" data-view="profile"><span class="nav-icon">◎</span> Profile &amp; documents</button>
+      </nav>
+      <div class="sidebar-footer"><div class="trust-seal">✓</div><div><strong>Transparent by design</strong><small>Every action is timestamped</small></div></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar"><button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button><div class="breadcrumb"><span>Citizen portal</span><strong>/ Overview</strong></div><div class="top-actions"><button class="icon-button" id="notificationButton" aria-label="Notifications">◔<i></i></button><div class="top-avatar">RK</div></div></header>
+      <div class="page-wrap">
+        <section class="welcome-row"><div><p class="eyebrow">TUESDAY, 02 SEPTEMBER 2026</p><h1>Good morning, Riya<span class="dot">.</span></h1><p class="intro">Your government services, clearly explained and easy to track.</p></div><button class="primary-button" data-view-target="services"><span>＋</span> Start an application</button></section>
+
+        <section class="stats-grid" aria-label="Application summary">
+          <article class="stat-card"><div class="stat-top"><span>Active applications</span><span class="stat-icon blue">◫</span></div><strong>02</strong><small><b class="up">↑ 1</b> since last month</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Next deadline</span><span class="stat-icon amber">◷</span></div><strong>14 <small>days</small></strong><small>Income Certificate <b class="muted">• 16 Sep</b></small></article>
+          <article class="stat-card"><div class="stat-top"><span>Documents ready</span><span class="stat-icon green">✓</span></div><strong>08</strong><small><b class="up">All verified</b> for reuse</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Open notifications</span><span class="stat-icon coral">◔</span></div><strong>03</strong><small><b class="coral-text">2 need attention</b></small></article>
+        </section>
+
+        <section class="content-grid">
+          <div class="main-column">
+            <div class="section-heading"><div><p class="eyebrow">LIVE STATUS</p><h2>Applications in progress</h2></div><button class="text-button" data-view-target="applications">View all <span>→</span></button></div>
+            <article class="application-card featured"><div class="app-head"><div class="app-service-icon">⌂</div><div><span class="status-pill blue-pill">In progress</span><h3>Building Permission</h3><p>Application ID <strong>SS-BP-2026-00481</strong></p></div><button class="kebab" aria-label="More options">•••</button></div><div class="progress-line"><div class="progress-fill"></div><span class="progress-marker done">✓</span><span class="progress-marker done">✓</span><span class="progress-marker current">3</span><span class="progress-marker">4</span><span class="progress-marker">5</span></div><div class="stage-labels"><span>Submitted</span><span>Documents verified</span><span class="current-label">Officer review</span><span>Inspection</span><span>Decision</span></div><div class="app-meta"><span><i class="meta-icon">◷</i> Updated 2 hours ago</span><span><i class="meta-icon amber-text">!</i> SLA due 28 Sep 2026</span><button class="outline-button" data-view-target="tracking">Track application <span>→</span></button></div></article>
+            <article class="application-card compact-card"><div class="app-head"><div class="app-service-icon income">⌁</div><div><span class="status-pill amber-pill">Awaiting action</span><h3>Income Certificate</h3><p>Application ID <strong>SS-IC-2026-00317</strong></p></div><button class="kebab" aria-label="More options">•••</button></div><div class="compact-footer"><span><i class="meta-icon">◷</i> Submitted 28 Aug 2026</span><span class="required-action">Action required</span><button class="outline-button small" data-view-target="applications">Open <span>→</span></button></div></article>
+
+            <div class="section-heading services-heading"><div><p class="eyebrow">EXPLORE SERVICES</p><h2>What do you need today?</h2></div><button class="text-button" data-view-target="services">Browse all <span>→</span></button></div>
+            <div class="service-grid"><button class="service-tile" data-service="Building Permission"><span class="tile-icon house">⌂</span><strong>Building &amp; property</strong><small>Permits, NOCs, land records</small><span class="tile-arrow">↗</span></button><button class="service-tile" data-service="Certificates"><span class="tile-icon cert">▤</span><strong>Certificates</strong><small>Income, caste, residence</small><span class="tile-arrow">↗</span></button><button class="service-tile" data-service="Business Registration"><span class="tile-icon business">▥</span><strong>Business &amp; trade</strong><small>Licenses and registrations</small><span class="tile-arrow">↗</span></button></div>
+          </div>
+          <aside class="right-column"><div class="assistant-card"><div class="assistant-top"><div class="assistant-orb">✦</div><div><p class="eyebrow">SMART ASSIST</p><h3>What are you looking to do?</h3></div></div><p>Tell me in your own words. I’ll find the right service and explain every step.</p><div class="assistant-input"><input id="assistantInput" type="text" placeholder="e.g. I want to build a house"><button id="assistantSend" aria-label="Ask assistant">→</button></div><div class="suggestions"><button>Get a certificate</button><button>Start a business</button></div><div class="assistant-result" id="assistantResult"></div></div><div class="transparency-card"><div class="card-title"><span>◉</span><h3>Public transparency</h3><button aria-label="Open transparency dashboard">↗</button></div><p>See how services are moving across departments.</p><div class="transparency-row"><div><strong>94.2%</strong><small>within SLA</small></div><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="transparency-foot"><span><b class="green-dot"></b> Updated today, 09:30</span><button>View dashboard →</button></div></div><div class="help-card"><span class="help-icon">?</span><div><strong>Need help?</strong><p>Our support team is here to guide you.</p><button>Visit help centre →</button></div></div></aside>
+        </section>
+        <footer><span>SmartSetu India is an academic prototype.</span><span>Designed for transparent public services <b>•</b> Privacy <b>•</b> Accessibility</span></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast-message" id="toast" role="status">Opening service details...</div>
+  <script src="app.js"></script>
+</body>
+</html>
